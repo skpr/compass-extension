@@ -20,6 +20,22 @@ updates:
         applies-to: security-updates
         patterns: [ "*" ]
 
+  - package-ecosystem: "rust-toolchain"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "tuesday"
+      time: "07:30"
+      timezone: "Australia/Sydney"
+    commit-message:
+      prefix: "build"
+      include: "scope"
+    cooldown:
+      default-days: 2
+    groups:
+      rust-toolchain-deps:
+        patterns: [ "*" ]
+
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
