@@ -1,5 +1,6 @@
-[tools]
-rust = "1.91.1"
+[settings]
+# Take the Rust version from rust-toolchain.toml so it follows Dependabot bumps.
+idiomatic_version_file_enable_tools = ["rust"]
 
 [env]
 RUSTFLAGS = "-C target-feature=-crt-static"
